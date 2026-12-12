@@ -1,11 +1,11 @@
 # Applied AI Solutions for Business and Technology<br>
 **Madhu Prakash Behara**<br>
 ## Reflection<br>
-In my first project, I compared housing price predictions using root mean squared error. By the time I worked on SMS spam detection, I was asking a different question. What happens when a model gets a prediction wrong? A spam message that slips through is annoying. A real message that gets filtered out might be the one someone was waiting for.<br>
-Across these projects, I practiced cleaning data, scaling features, tuning model parameters and visualizing results. Decision trees helped me trace a prediction back to individual choices. Dimensionality reduction made me ask how much useful information I could keep with fewer features.<br>
-As a software engineer, I’d start a business project by asking the people using the system which mistakes cause the most trouble. I’d test a simple model first, compare alternatives on held-out data and review examples where the predictions went wrong.<br>
+In the housing project, I could compare two models by looking at their root mean squared error. With the SMS classifier, the first thing I wanted to do was type in a message of my own and see where it ended up. I can live with an occasional spam text in my inbox. I’d be more concerned if the filter hid a message I was waiting for.<br><br>
+That difference helped me understand why precision and recall matter. It also changed what I’d ask before building a classifier at work. If the model flags a claim for review, how much time does someone spend checking it? What happens if the model misses a claim that needed attention?<br><br>
+The decision tree plots were especially useful to me as a software engineer. I could follow a prediction one split at a time, much like stepping through a function. With support vector machines, I had to pay closer attention to how I scaled the inputs. I also practiced cleaning data, reducing the number of features and checking whether tuning a model helped on examples it hadn’t seen before.<br>
 ## AI Statement<br>
-I used generative AI to help draft and revise notebook code, explain model behavior and troubleshoot errors. For the SMS project, I used it to simplify the prediction code so I could type a message and see the predicted class and spam probability. I also used it to organize this portfolio and edit the reflection.<br>
+I used generative AI to draft parts of the notebooks, work through errors and understand how the models made predictions. For the SMS project, I asked for help replacing the text box and button with a simple Python input prompt so I could test a message directly in the notebook. I also used it to organize the project links and revise this reflection.<br>
 ## Projects completed in this course<br>
 [Project 1 Chapter 1: Machine Learning Review](https://drive.google.com/file/d/1sE5C5qCocFUtlzp1zexI07_O95AxMGu3/view)<br>
 [Project 2 Chapter 3: Classification](https://colab.research.google.com/drive/1FU35IUMRBuSCK6Jn_IuxJ7JwXkEs1Z51?usp=sharing)<br>
